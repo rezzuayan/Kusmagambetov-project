@@ -9,6 +9,8 @@
       m0nesy: 'images/m0nesy.jpg'
     },
     products: {
+      'logitech g pro x superlight 2': 'images/Logitech G PRO X Superlight 2.png',
+      'zowie ec2-dw': 'images/ZOWIE EC2-DW.png',
       'wooting 80he+': 'images/Wooting 80HE+.jpg',
       'logitech g pro x tkl rapid': 'images/logitech g pro x tkl rapid.png',
       'hyperx cloud iii': 'images/HyperX Cloud III.png',
@@ -126,7 +128,7 @@
   });
 
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 900) setMenu(false);
+    if (window.innerWidth >= 1024) setMenu(false);
   });
 
   backToTop?.addEventListener('click', () => {
@@ -145,6 +147,8 @@
     productCards.forEach((card) => {
       card.classList.toggle('is-hidden', filter !== 'all' && card.dataset.category !== filter);
     });
+    const count = document.getElementById('shown-count');
+    if (count) count.textContent = String(productCards.filter((c) => !c.classList.contains('is-hidden')).length);
   };
 
   filterButtons.forEach((btn) => {
@@ -197,12 +201,12 @@
       note: 'Примерные цены для справки.',
       setup: [
         { type: 'Мышь', name: 'ZOWIE (прототип)', price: 'нет в наличии' },
-        { type: 'Клавиатура', name: 'Wooting 80HE+', price: '27 990 ₽' },
-        { type: 'Коврик', name: 'SteelSeries QcK Large', price: '2 990 ₽' },
-        { type: 'Наушники', name: 'HyperX Cloud II', price: '9 490 ₽' },
-        { type: 'Монитор', name: 'BenQ ZOWIE XL2586X+', price: '89 990 ₽' }
+        { type: 'Клавиатура', name: 'Wooting 80HE+', price: '122 700 ₸' },
+        { type: 'Коврик', name: 'SteelSeries QcK Large', price: '16 700 ₸' },
+        { type: 'Наушники', name: 'HyperX Cloud II', price: '44 600 ₸' },
+        { type: 'Монитор', name: 'BenQ ZOWIE XL2586X+', price: '502 100 ₸' }
       ],
-      total: '130 460 ₽'
+      total: '686 100 ₸'
     },
     s1mple: {
       name: 's1mple',
@@ -210,13 +214,13 @@
       role: 'AWPer',
       note: 'Примерные цены для справки.',
       setup: [
-        { type: 'Мышь', name: 'Logitech G Pro X Superlight 2', price: '12 490 ₽' },
-        { type: 'Клавиатура', name: 'Logitech G Pro X TKL', price: '19 990 ₽' },
-        { type: 'Коврик', name: 'SteelSeries QcK Performance Speed', price: '4 490 ₽' },
-        { type: 'Наушники', name: 'Logitech G Pro X 2 Lightspeed', price: '20 990 ₽' },
-        { type: 'Монитор', name: 'ZOWIE XL2546K', price: '54 990 ₽' }
+        { type: 'Мышь', name: 'Logitech G Pro X Superlight 2', price: '69 700 ₸' },
+        { type: 'Клавиатура', name: 'Logitech G Pro X TKL', price: '111 500 ₸' },
+        { type: 'Коврик', name: 'SteelSeries QcK Performance Speed', price: '25 100 ₸' },
+        { type: 'Наушники', name: 'Logitech G Pro X 2 Lightspeed', price: '117 100 ₸' },
+        { type: 'Монитор', name: 'ZOWIE XL2546K', price: '306 800 ₸' }
       ],
-      total: '112 950 ₽'
+      total: '630 200 ₸'
     },
     kyousuke: {
       name: 'kyousuke',
@@ -224,13 +228,13 @@
       role: 'Rifler',
       note: 'Примерные цены для справки.',
       setup: [
-        { type: 'Мышь', name: 'Logitech G Pro X Superlight 2', price: '12 490 ₽' },
-        { type: 'Клавиатура', name: 'Wooting 80HE', price: '26 990 ₽' },
-        { type: 'Коврик', name: 'SteelSeries QcK Heavy', price: '3 490 ₽' },
-        { type: 'Наушники', name: 'HyperX Cloud II', price: '7 990 ₽' },
-        { type: 'Монитор', name: 'ZOWIE XL2546K', price: '54 990 ₽' }
+        { type: 'Мышь', name: 'Logitech G Pro X Superlight 2', price: '69 700 ₸' },
+        { type: 'Клавиатура', name: 'Wooting 80HE', price: '150 600 ₸' },
+        { type: 'Коврик', name: 'SteelSeries QcK Heavy', price: '19 500 ₸' },
+        { type: 'Наушники', name: 'HyperX Cloud II', price: '44 600 ₸' },
+        { type: 'Монитор', name: 'ZOWIE XL2546K', price: '306 800 ₸' }
       ],
-      total: '105 950 ₽'
+      total: '591 200 ₸'
     },
     m0nesy: {
       name: 'm0NESY',
@@ -238,13 +242,13 @@
       role: 'AWPer',
       note: 'Примерные цены для справки.',
       setup: [
-        { type: 'Мышь', name: 'Logitech G Pro X Superlight 2', price: '12 490 ₽' },
-        { type: 'Клавиатура', name: 'Logitech G Pro X TKL', price: '19 990 ₽' },
-        { type: 'Коврик', name: 'SteelSeries QcK Heavy', price: '3 490 ₽' },
-        { type: 'Наушники', name: 'Logitech G Pro X + G333', price: '13 990 ₽' },
-        { type: 'Монитор', name: 'BenQ ZOWIE XL2586X+', price: '89 990 ₽' }
+        { type: 'Мышь', name: 'Logitech G Pro X Superlight 2', price: '69 700 ₸' },
+        { type: 'Клавиатура', name: 'Logitech G Pro X TKL', price: '111 500 ₸' },
+        { type: 'Коврик', name: 'SteelSeries QcK Heavy', price: '19 500 ₸' },
+        { type: 'Наушники', name: 'Logitech G Pro X + G333', price: '78 100 ₸' },
+        { type: 'Монитор', name: 'BenQ ZOWIE XL2586X+', price: '502 100 ₸' }
       ],
-      total: '139 950 ₽'
+      total: '780 900 ₸'
     }
   };
 
@@ -340,6 +344,18 @@
     if (!name || !contact) {
       if (formNote) {
         formNote.textContent = 'Укажи имя и контакт.';
+        formNote.className = 'form-note is-error';
+      }
+      return;
+    }
+
+    const validContact =
+      /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(contact) ||
+      /^@[A-Za-z0-9_]{5,32}$/.test(contact) ||
+      /^\+?[\d\s()-]{10,18}$/.test(contact);
+    if (!validContact) {
+      if (formNote) {
+        formNote.textContent = 'Проверь контакт: почта, @username или телефон.';
         formNote.className = 'form-note is-error';
       }
       return;
