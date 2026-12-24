@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXT//PRO — магазин игровых девайсов. Мыши, клавиатуры, мониторы и доставка по Астане и Казахстану.">
+  <title>NEXT//PRO — Игровые девайсы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 17.87 6.1 20.98l1.13-6.58L2.45 9.74l6.6-.96L12 2.8z"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7v-5z"/><circle cx="8" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 6v5c0 5.25-3.4 8.74-8 10-4.6-1.26-8-4.75-8-10V6l8-3z"/><path d="m9 12 2 2 4-5"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M17 19v1a2 2 0 0 1-2 2h-2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h2l2.1 9.2a1 1 0 0 0 1 .8h7.9a1 1 0 0 0 1-.7L19 8H7"/><circle cx="9.5" cy="18.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="16.5" cy="18.5" r="1.3" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="8" r="4"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 10-12h-7z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 7.5 12 12 4 7.5 12 3Z"/><path d="M20 7.5V16.5L12 21 4 16.5V7.5"/><path d="M12 12v9"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="m4 7 8 7 8-7"/></symbol>
+    <symbol id="i-tg" viewBox="0 0 24 24" fill="currentColor"><path d="M21.8 4.6 2.9 11.9c-1.3.5-1.3 1.2-.2 1.6l4.8 1.5 1.9 5.8c.2.6.1.9.9.9.6 0 .9-.3 1.2-.6l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.6-1.4zM9.5 14.4l9.9-6.2c.5-.3.9-.1.6.2l-8.2 7.4-.3 3.4-2-4.8z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="NEXT PRO — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7h4l7 10V7h4v18h-4L8 15v10H4V7Z" fill="currentColor"/>
+            <path d="M22 10h6l-5 6 5 6h-6l-2.5-3.2V10Z" fill="currentColor" opacity=".9"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-name">NEXT//<span>PRO</span></span>
+          <span class="brand-sub">gear shop</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-menu" id="menu-icon"></use></svg>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Основная навигация">
+        <a class="nav-link" href="#top">Главная</a>
+        <a class="nav-link" href="#devices">Девайсы</a>
+        <a class="nav-link" href="#pros">Сетапы</a>
+        <a class="nav-link" href="#reviews">Отзывы</a>
+        <a class="nav-link" href="#delivery">Доставка</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-small" href="#order">
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-user"></use></svg>
+          <span>Заявка</span>
+        </a>
+        <a class="btn btn-primary btn-small" href="#devices">
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-cart"></use></svg>
+          <span>Каталог</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Главный экран">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">
+            <span class="kicker-line" aria-hidden="true"></span>
+            <span>Астана</span>
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span>2026</span>
+          </p>
+
+          <h1 class="hero-title">
+            <span>Девайсы</span>
+            <span class="lime">для игры</span>
+          </h1>
+
+          <p class="hero-lead">
+            Мыши, клавиатуры, наушники, ковры и мониторы, которыми играют в CS2 и других шутерах.
+            Поможем выбрать под хват, сенс и бюджет.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#devices">
+              <span>К каталогу</span>
+              <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+            <a class="btn btn-ghost" href="#pros">
+              <span>Сетапы игроков</span>
+            </a>
+          </div>
+
+          <div class="hero-badges">
+            <div class="h-badge">
+              <span class="h-badge-icon" aria-hidden="true"><svg width="18" height="18"><use href="#i-shield"></use></svg></span>
+              <span><strong>Гарантия</strong><span>До 24 месяцев</span></span>
+            </div>
+            <div class="h-badge">
+              <span class="h-badge-icon" aria-hidden="true"><svg width="18" height="18"><use href="#i-truck"></use></svg></span>
+              <span><strong>Астана и РК</strong><span>Отправка каждый день</span></span>
+            </div>
+            <div class="h-badge">
+              <span class="h-badge-icon" aria-hidden="true"><svg width="18" height="18"><use href="#i-bolt"></use></svg></span>
+              <span><strong>Подбор</strong><span>Под руку и игру</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-top">
+              <span class="pill pill-lime">Hall Effect</span>
+              <span class="pill">Wooting 80HE+</span>
+            </div>
+            <div class="hero-stage">
+              <div class="hero-stage-grid" aria-hidden="true"></div>
+              <div class="hero-stage-glow" aria-hidden="true"></div>
+              <img class="hero-product-img" src="images/Wooting 80HE+.jpg" alt="Wooting 80HE+" width="1200" height="1200" fetchpriority="high" decoding="async">
+              <div class="hero-float hero-float-a">
+                <span class="f-label">Polling</span>
+                <span class="f-val">8K HZ</span>
+              </div>
+              <div class="hero-float hero-float-b">
+                <span class="f-label">Свитчи</span>
+                <span class="f-val">HE</span>
+              </div>
+            </div>
+            <div class="hero-card-bottom">
+              <div>
+                <p class="hero-price-label">Популярная модель</p>
+                <p class="hero-price">21 990 <span>₽</span></p>
+              </div>
+              <a class="btn btn-primary btn-small" href="#devices">
+                <span>Смотреть</span>
+                <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-row container" aria-label="Показатели">
+        <div class="stat-cell">
+          <p class="val">148</p>
+          <p class="lab">Позиций</p>
+        </div>
+        <div class="stat-cell">
+          <p class="val">4.9<em>/5</em></p>
+          <p class="lab">Оценка</p>
+        </div>
+        <div class="stat-cell">
+          <p class="val">24 <em>мес</em></p>
+          <p class="lab">Гарантия</p>
+        </div>
+        <div class="stat-cell">
+          <p class="val">4 <em>про</em></p>
+          <p class="lab">Сетапа</p>
+        </div>
+        <div class="stat-cell">
+          <p class="val">1–3 <em>дн</em></p>
+          <p class="lab">По РК</p>
+        </div>
+      </div>
+
+      <div class="brand-strip">
+        <div class="container brand-strip-inner">
+          <span class="brand-strip-label">Бренды</span>
+          <div class="brand-logos" aria-label="Бренды">
+            <span class="brand-logo">Logitech</span>
+            <span class="brand-logo">Razer</span>
+            <span class="brand-logo">Zowie</span>
+            <span class="brand-logo">Wooting</span>
+            <span class="brand-logo">HyperX</span>
+            <span class="brand-logo">SteelSeries</span>
+            <span class="brand-logo">Artisan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-devices" id="devices" aria-labelledby="devices-title">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Каталог</p>
+            <h2 class="section-title" id="devices-title">Популярные<br><span class="muted">девайсы</span></h2>
+          </div>
+          <p class="section-lead">Базовый список моделей, которые чаще всего спрашивают.</p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="catalog-filters" aria-label="Фильтр категорий">
+            <button class="filter-btn is-active" data-filter="all" type="button">Все</button>
+            <button class="filter-btn" data-filter="keyboard" type="button">Клавиатуры</button>
+            <button class="filter-btn" data-filter="headset" type="button">Наушники</button>
+            <button class="filter-btn" data-filter="monitor" type="button">Мониторы</button>
+            <button class="filter-btn" data-filter="pad" type="button">Коврики</button>
+          </div>
+          <div class="catalog-sort"><span>Сортировка:</span> <strong>Популярное</strong></div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="keyboard">
+            <div class="product-media">
+              <span class="product-badge">Топ</span>
+              <img src="images/Wooting 80HE+.jpg" alt="Wooting 80HE+" loading="lazy" decoding="async" width="900" height="900">
+            </div>
+            <div class="product-body">
+              <p class="product-type">Клавиатура</p>
+              <h3 class="product-name">Wooting 80HE+</h3>
+              <p class="product-sub">Hall Effect · Rapid Trigger</p>
+              <div class="product-bottom">
+                <p class="product-price">21 990 <span>₽</span></p>
+                <button class="product-buy" type="button" aria-label="Выбрать Wooting 80HE+" data-pick="Wooting 80HE+">
+                  <svg width="18" height="18" aria-hidden="true"><use href="#i-cart"></use></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="keyboard">
+            <div class="product-media">
+              <span class="product-badge alt">Pro</span>
+              <img src="images/logitech g pro x tkl rapid.jpg" alt="Logitech G PRO X TKL Rapid" loading="lazy" decoding="async" width="900" height="900">
+            </div>
+            <div class="product-body">
+              <p class="product-type">Клавиатура</p>
+              <h3 class="product-name">Logitech G PRO X TKL Rapid</h3>
+              <p class="product-sub">TKL · Magnetic analog</p>
+              <div class="product-bottom">
+                <p class="product-price">19 990 <span>₽</span></p>
+                <button class="product-buy" type="button" aria-label="Выбрать Logitech G PRO X TKL Rapid" data-pick="Logitech G PRO X TKL Rapid">
+                  <svg width="18" height="18" aria-hidden="true"><use href="#i-cart"></use></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="headset">
+            <div class="product-media">
+              <img src="images/HyperX Cloud III.jpg" alt="HyperX Cloud III" loading="lazy" decoding="async" width="900" height="900">
+            </div>
+            <div class="product-body">
+              <p class="product-type">Наушники</p>
+              <h3 class="product-name">HyperX Cloud III</h3>
+              <p class="product-sub">53 мм · DTS · USB-C / 3.5 мм</p>
+              <div class="product-bottom">
+                <p class="product-price">9 490 <span>₽</span></p>
+                <button class="product-buy" type="button" aria-label="Выбрать HyperX Cloud III" data-pick="HyperX Cloud III">
+                  <svg width="18" height="18" aria-hidden="true"><use href="#i-cart"></use></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="headset">
+            <div class="product-media">
+              <img src="images/Logitech G PRO X 2 Lightspeed.jpg" alt="Logitech G PRO X 2 Lightspeed" loading="lazy" decoding="async" width="900" height="900">
+            </div>
+            <div class="product-body">
+              <p class="product-type">Наушники</p>
+              <h3 class="product-name">Logitech G PRO X 2 Lightspeed</h3>
+              <p class="product-sub">50 мм · Wireless · до 50 ч</p>
+              <div class="product-bottom">
+                <p class="product-price">20 990 <span>₽</span></p>
+                <button class="product-buy" type="button" aria-label="Выбрать Logitech G PRO X 2 Lightspeed" data-pick="Logitech G PRO X 2 Lightspeed">
+                  <svg width="18" height="18" aria-hidden="true"><use href="#i-cart"></use></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="monitor">
+            <div class="product-media">
+              <span class="product-badge">360 Hz</span>
+              <img src="images/ZOWIE XL2566K.jpg" alt="ZOWIE XL2566K" loading="lazy" decoding="async" width="900" height="900">
+            </div>
+            <div class="product-body">
+              <p class="product-type">Монитор</p>
+              <h3 class="product-name">ZOWIE XL2566K</h3>
+              <p class="product-sub">24.5" · 360 Гц · DyAc+</p>
+              <div class="product-bottom">
+                <p class="product-price">74 990 <span>₽</span></p>
+                <button class="product-buy" type="button" aria-label="Выбрать ZOWIE XL2566K" data-pick="ZOWIE XL2566K">
+                  <svg width="18" height="18" aria-hidden="true"><use href="#i-cart"></use></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="pad">
+            <div class="product-media">
+              <img src="images/Artisan Zero Soft XXL.jpg" alt="Artisan Zero Soft XXL" loading="lazy" decoding="async" width="900" height="900">
+            </div>
+            <div class="product-body">
+              <p class="product-type">Коврик</p>
+              <h3 class="product-name">Artisan Zero Soft XXL</h3>
+              <p class="product-sub">Soft · Japan</p>
+              <div class="product-bottom">
+                <p class="product-price">5 990 <span>₽</span></p>
+                <button class="product-buy" type="button" aria-label="Выбрать Artisan Zero Soft XXL" data-pick="Artisan Zero Soft XXL">
+                  <svg width="18" height="18" aria-hidden="true"><use href="#i-cart"></use></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="catalog-foot">
+          <p class="catalog-note">Показано <strong>6</strong> позиций</p>
+          <a class="btn btn-ghost" href="#order">
+            <span>Оставить заявку</span>
+            <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pros" id="pros" aria-labelledby="pros-title">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Сетапы</p>
+            <h2 class="section-title" id="pros-title">Конфиги<br><span class="muted">игроков</span></h2>
+          </div>
+          <p class="section-lead">Нажми на карточку, чтобы посмотреть список девайсов.</p>
+        </div>
+
+        <div class="pros-layout">
+          <button class="player-card" type="button" data-player="donk" aria-label="Открыть сетап donk">
+            <div class="player-media">
+              <img data-player-img src="images/donk.avif" alt="Сетап donk" loading="lazy" decoding="async">
+              <span class="player-role">Rifler</span>
+              <span class="player-index">01</span>
+              <div class="player-overlay">
+                <p class="player-team"><span class="dot" aria-hidden="true"></span>Team Spirit</p>
+                <h3 class="player-name">donk</h3>
+                <p class="player-real">Данил Крышковец</p>
+                <div class="player-tags">
+                  <span class="player-tag">CS2</span>
+                </div>
+              </div>
+            </div>
+            <div class="player-body">
+              <span class="player-cta">Открыть список</span>
+              <span class="player-arrow" aria-hidden="true"><svg width="18" height="18"><use href="#i-arrow-up-right"></use></svg></span>
+            </div>
+          </button>
+
+          <button class="player-card" type="button" data-player="s1mple" aria-label="Открыть сетап s1mple">
+            <div class="player-media">
+              <img data-player-img src="images/s1mple.avif" alt="Сетап s1mple" loading="lazy" decoding="async">
+              <span class="player-role">AWPer</span>
+              <span class="player-index">02</span>
+              <div class="player-overlay">
+                <p class="player-team"><span class="dot" aria-hidden="true"></span>CS2</p>
+                <h3 class="player-name">s1mple</h3>
+                <p class="player-real">Александр Костылев</p>
+                <div class="player-tags">
+                  <span class="player-tag">AWP</span>
+                </div>
+              </div>
+            </div>
+            <div class="player-body">
+              <span class="player-cta">Открыть список</span>
+              <span class="player-arrow" aria-hidden="true"><svg width="18" height="18"><use href="#i-arrow-up-right"></use></svg></span>
+            </div>
+          </button>
+
+          <button class="player-card" type="button" data-player="kyousuke" aria-label="Открыть сетап kyousuke">
+            <div class="player-media">
+              <img data-player-img src="images/kyousuke.png" alt="Сетап kyousuke" loading="lazy" decoding="async">
+              <span class="player-role">Rifler</span>
+              <span class="player-index">03</span>
+              <div class="player-overlay">
+                <p class="player-team"><span class="dot" aria-hidden="true"></span>CS2</p>
+                <h3 class="player-name">kyousuke</h3>
+                <p class="player-real">Максим Лукин</p>
+                <div class="player-tags">
+                  <span class="player-tag">Rifle</span>
+                </div>
+              </div>
+            </div>
+            <div class="player-body">
+              <span class="player-cta">Открыть список</span>
+              <span class="player-arrow" aria-hidden="true"><svg width="18" height="18"><use href="#i-arrow-up-right"></use></svg></span>
+            </div>
+          </button>
+
+          <button class="player-card" type="button" data-player="m0nesy" aria-label="Открыть сетап m0NESY">
+            <div class="player-media">
+              <img data-player-img src="images/m0nesy.avif" alt="Сетап m0NESY" loading="lazy" decoding="async">
+              <span class="player-role">AWPer</span>
+              <span class="player-index">04</span>
+              <div class="player-overlay">
+                <p class="player-team"><span class="dot" aria-hidden="true"></span>CS2</p>
+                <h3 class="player-name">m0NESY</h3>
+                <p class="player-real">Илья Осипов</p>
+                <div class="player-tags">
+                  <span class="player-tag">AWP</span>
+                </div>
+              </div>
+            </div>
+            <div class="player-body">
+              <span class="player-cta">Открыть список</span>
+              <span class="player-arrow" aria-hidden="true"><svg width="18" height="18"><use href="#i-arrow-up-right"></use></svg></span>
+            </div>
+          </button>
+        </div>
+
+        <div class="pros-note">
+          <p>Списки собраны по открытым данным и могут со временем меняться.</p>
+          <a class="btn btn-ghost btn-small" href="#order"><span>Подобрать аналог</span><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-trust" id="reviews" aria-labelledby="trust-title">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Отзывы</p>
+            <h2 class="section-title" id="trust-title">Что пишут<br><span class="muted">покупатели</span></h2>
+          </div>
+          <p class="section-lead">Короткие отзывы по заказам и доставке.</p>
+        </div>
+
+        <div class="trust-layout">
+          <div class="reviews">
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="Оценка 5 из 5">
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg>
+                </div>
+                <span class="review-source">CS2</span>
+              </div>
+              <p class="review-text">«Взял Wooting и коврик. Привезли в Астане быстро, коробка целая, всё работает.»</p>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">А</span>
+                <span class="review-meta"><span class="review-name">Артём К.</span><span class="review-sub">Астана</span></span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="Оценка 5 из 5">
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg>
+                </div>
+                <span class="review-source">Клавиатура</span>
+              </div>
+              <p class="review-text">«Помогли определиться с моделью на подарок, в телеге ответили нормально и без воды.»</p>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">М</span>
+                <span class="review-meta"><span class="review-name">Марина С.</span><span class="review-sub">Алматы</span></span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="Оценка 5 из 5">
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg><svg width="16" height="16" aria-hidden="true"><use href="#i-star"></use></svg>
+                </div>
+                <span class="review-source">Монитор</span>
+              </div>
+              <p class="review-text">«Брал монитор для дома. Проверили перед отправкой, трек скинули сразу.»</p>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">Е</span>
+                <span class="review-meta"><span class="review-name">Егор П.</span><span class="review-sub">Караганда</span></span>
+              </div>
+            </article>
+          </div>
+
+          <div class="delivery" id="delivery">
+            <div class="delivery-card">
+              <p class="delivery-kicker">Доставка</p>
+              <h3 class="delivery-title">Астана<br><span>и регионы</span></h3>
+              <ul class="delivery-list">
+                <li class="delivery-item">
+                  <span class="delivery-icon" aria-hidden="true"><svg width="22" height="22"><use href="#i-truck"></use></svg></span>
+                  <span class="delivery-text">
+                    <strong>По Астане — 1 день</strong>
+                    <span>Курьером или самовывоз по договорённости.</span>
+                  </span>
+                </li>
+                <li class="delivery-item">
+                  <span class="delivery-icon" aria-hidden="true"><svg width="22" height="22"><use href="#i-box"></use></svg></span>
+                  <span class="delivery-text">
+                    <strong>По Казахстану — 2–5 дней</strong>
+                    <span>Отправляем службами доставки, трек в день заказа.</span>
+                  </span>
+                </li>
+                <li class="delivery-item">
+                  <span class="delivery-icon" aria-hidden="true"><svg width="22" height="22"><use href="#i-shield"></use></svg></span>
+                  <span class="delivery-text">
+                    <strong>Гарантия</strong>
+                    <span>Чек и гарантийный талон в комплекте.</span>
+                  </span>
+                </li>
+                <li class="delivery-item">
+                  <span class="delivery-icon" aria-hidden="true"><svg width="22" height="22"><use href="#i-headset"></use></svg></span>
+                  <span class="delivery-text">
+                    <strong>Связь</strong>
+                    <span>Отвечаем в Telegram и по почте.</span>
+                  </span>
+                </li>
+              </ul>
+              <a class="btn btn-primary btn-full" href="#order">
+                <span>Написать нам</span>
+                <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-order" id="order" aria-labelledby="order-title">
+      <div class="container order-layout">
+        <div class="order-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Контакты</p>
+          <h2 class="section-title" id="order-title">Заявка<br><span class="lime" style="color:var(--lime)">на подбор</span></h2>
+          <p class="section-lead">Напиши, какой девайс нужен или какой бюджет.</p>
+
+          <div class="contact-cards">
+            <a class="contact-card" href="https://t.me/aynrez0" target="_blank" rel="noopener noreferrer">
+              <span class="contact-card-icon" aria-hidden="true"><svg width="20" height="20"><use href="#i-tg"></use></svg></span>
+              <span><small>Telegram</small><strong>aynrez0@</strong></span>
+            </a>
+            <a class="contact-card" href="mailto:aankusmagambetov@gmail.com">
+              <span class="contact-card-icon" aria-hidden="true"><svg width="20" height="20"><use href="#i-mail"></use></svg></span>
+              <span><small>Почта</small><strong>aankusmagambetov@gmail.com</strong></span>
+            </a>
+            <a class="contact-card" href="tel:+77769160860">
+              <span class="contact-card-icon" aria-hidden="true"><svg width="20" height="20"><use href="#i-headset"></use></svg></span>
+              <span><small>Телефон</small><strong>+7 776 916 0860</strong></span>
+            </a>
+            <div class="contact-card">
+              <span class="contact-card-icon" aria-hidden="true"><svg width="20" height="20"><use href="#i-pin"></use></svg></span>
+              <span><small>Город</small><strong>Астана</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <form class="order-form" id="order-form" novalidate>
+          <label class="field">
+            <span class="field-label">Имя</span>
+            <input class="field-input" type="text" name="name" placeholder="Имя" autocomplete="name" required>
+          </label>
+          <label class="field">
+            <span class="field-label">Telegram или почта</span>
+            <input class="field-input" type="text" name="contact" placeholder="aynrez0@ или почта" required>
+          </label>
+          <label class="field field-full">
+            <span class="field-label">Модель</span>
+            <select class="field-input field-select" name="need" id="need-select">
+              <option value="Подбор сетапа" selected>Подобрать сетап</option>
+              <option value="Wooting 80HE+">Wooting 80HE+</option>
+              <option value="Logitech G PRO X TKL Rapid">Logitech G PRO X TKL Rapid</option>
+              <option value="HyperX Cloud III">HyperX Cloud III</option>
+              <option value="Logitech G PRO X 2 Lightspeed">Logitech G PRO X 2 Lightspeed</option>
+              <option value="ZOWIE XL2566K">ZOWIE XL2566K</option>
+              <option value="Artisan Zero Soft XXL">Artisan Zero Soft XXL</option>
+              <option value="Сетап donk">Сетап donk</option>
+              <option value="Сетап s1mple">Сетап s1mple</option>
+              <option value="Сетап kyousuke">Сетап kyousuke</option>
+              <option value="Сетап m0NESY">Сетап m0NESY</option>
+            </select>
+          </label>
+          <label class="field field-full">
+            <span class="field-label">Комментарий</span>
+            <textarea class="field-input field-textarea" name="message" rows="4" placeholder="Игра, бюджет, пожелания"></textarea>
+          </label>
+          <button class="btn btn-primary btn-full field-full" type="submit">
+            <span>Отправить</span>
+            <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+          <p class="form-note" id="form-note" role="status" aria-live="polite">Форма работает в демо-режиме на стороне клиента.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a class="brand" href="#top" aria-label="NEXT PRO — на главную">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 7h4l7 10V7h4v18h-4L8 15v10H4V7Z" fill="currentColor"/>
+              <path d="M22 10h6l-5 6 5 6h-6l-2.5-3.2V10Z" fill="currentColor" opacity=".9"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">
+            <span class="brand-name">NEXT//<span>PRO</span></span>
+            <span class="brand-sub">gear shop</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Каталог игровых девайсов и подборок сетапов.</p>
+        <div class="footer-socials">
+          <a class="social-link" href="https://t.me/aynrez0" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21.8 4.6 2.9 11.9c-1.3.5-1.3 1.2-.2 1.6l4.8 1.5 1.9 5.8c.2.6.1.9.9.9.6 0 .9-.3 1.2-.6l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.6-1.4zM9.5 14.4l9.9-6.2c.5-.3.9-.1.6.2l-8.2 7.4-.3 3.4-2-4.8z"/></svg>
+          </a>
+          <a class="social-link" href="mailto:aankusmagambetov@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 7 8-7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <p class="footer-heading">Разделы</p>
+        <ul class="footer-links">
+          <li><a href="#top">Главная</a></li>
+          <li><a href="#devices">Девайсы</a></li>
+          <li><a href="#pros">Сетапы</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#delivery">Доставка</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-nav">
+        <p class="footer-heading">Контакты</p>
+        <ul class="footer-links">
+          <li><a href="tel:+77769160860">+7 776 916 0860</a></li>
+          <li><a href="mailto:aankusmagambetov@gmail.com">aankusmagambetov@gmail.com</a></li>
+          <li><a href="https://t.me/aynrez0" target="_blank" rel="noopener noreferrer">aynrez0@</a></li>
+          <li><span class="footer-muted">Астана</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-nav">
+        <p class="footer-heading">Инфо</p>
+        <ul class="footer-links">
+          <li><span class="footer-muted">Гарантия до 24 мес</span></li>
+          <li><span class="footer-muted">Доставка по РК</span></li>
+          <li><span class="footer-accent">Астана</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy">© <span id="year"></span> NEXT//PRO</p>
+      <p class="footer-copy footer-copy-muted">Астана</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Наверх">
+    <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+  </button>
+
+  <div class="modal" id="player-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+      <div class="modal-layout">
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" width="900" height="1125">
+        </div>
+        <div class="modal-content">
+          <p class="modal-eyebrow">Сетап</p>
+          <h3 class="modal-title" id="modal-title">donk</h3>
+          <p class="modal-sub" id="modal-sub">Данил Крышковец</p>
+          <p class="modal-role" id="modal-role"><span class="dot" aria-hidden="true"></span><span id="modal-role-text">Rifler</span></p>
+
+          <div class="setup-list" id="modal-setup"></div>
+
+          <div class="modal-total">
+            <span class="modal-total-label">Ориентир по списку</span>
+            <span class="modal-total-val" id="modal-total">0 ₽</span>
+          </div>
+
+          <div class="modal-actions">
+            <a class="btn btn-primary" href="#order" id="modal-order-btn">
+              <span>В заявку</span>
+              <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+            <button class="btn btn-ghost" type="button" id="modal-close-btn">Закрыть</button>
+          </div>
+          <p class="modal-note" id="modal-note">Примерные цены для справки.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
